@@ -1,5 +1,5 @@
 # Hi, I'm Nathanael Noah Purwoadi! 👋
-**Handles EUYSKUYYY on itch.io**
+**Handles EUYSKUYYY on itch.io <a href="https://euyskuyyy.itch.io">here!</a>**
 <img src="assets/banner itch io new.png" width="100%" alt="Project 1" />
 ---
 
