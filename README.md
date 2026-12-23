@@ -8,10 +8,10 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/euyccc.gif" width="100%" alt="Project 1" />
+      <img src="assets/euyccc new.gif" width="100%" alt="Project 1" />
       <br><br>
       <b>Chimmy Collect Crystal</b><br>
-      Chimmy Collect Crystal a remade Scratch game in Unity where you collect crystals and avoiding flying cats for some reason. Features a new mode with items, leaderboard, and some improvements.<br>
+      Chimmy Collect Crystal is my Scratch game remake on Unity where you collect crystals and avoiding flying cats for some reason. Features a new mode with items, leaderboard, and some improvements.<br>
       🔗 <a href="https://euyskuyyy.itch.io/chimmy-collect-crystal">Play on itch.io</a> · <a href="https://github.com/n04heuyyy/chimmy_collect_crystal">Repository</a>
     </td>
     <td width="50%" valign="top">
