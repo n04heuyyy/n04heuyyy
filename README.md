@@ -26,12 +26,12 @@
     <td width="50%" valign="top">
       <img src="assets/ninefive.gif" width="100%" alt="Project 3" />
       <br><br>
-      <b>nine-five (WIP)</b><br>
-      nine-five is a serious file sorting game where you sort oncoming files in your office. Features items and upgrades to help you, and increasingly challenging mechanics as new days pass. The preview is an AI mockup, not the real game yet, it's still WIP.<br>
+      <b>DocuRush (WIP)</b><br>
+      DocuRush is a serious file sorting game where you sort oncoming files in your office. Features items and upgrades to help you, and increasingly challenging mechanics as new days pass, can you survive all 5 days? The preview is an AI mockup, not the real game yet, it's still WIP.<br>
       🔗 <a href="https://euyskuyyy.itch.io/nine-five">Play on itch.io</a> · <a href="https://github.com/n04heuyyy/nine-five">Repository</a>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/euybattle.gif" width="100%" alt="Project 4" />
+      <img src="assets/euybattle new.gif" width="100%" alt="Project 4" />
       <br><br>
       <b>Euyskuyyy Battlefield</b><br>
       Euyskuyyy Battlefield is a customized WW2-themed 2D turn-based strategy game where you command units to victory. Features many different units from different factions, skirmish maps, and a bot AI to play with.<br>
