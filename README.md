@@ -3,7 +3,7 @@
 <img src="assets/banner itch io new.png" width="100%" alt="Project 1" />
 ---
 
-### 🚀 Featured Projects
+### 🚀 Featured Projects by EUYSKUYYY
 
 <table width="100%">
   <tr>
